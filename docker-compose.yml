@@ -1,0 +1,33 @@
+services:
+  api:
+    build: ./backend
+    container_name: accident_api
+    command: gunicorn -b 0.0.0.0:8000 app:app
+    ports:
+      - "8000:8000"
+    depends_on:
+      - db
+    environment:
+      - DATABASE_URL=postgresql://accident_user:accident_pass@db:5432/accident_db
+      - DB_HOST=db
+      - DB_PORT=5432
+      - DB_USER=accident_user
+      - DB_PASSWORD=accident_pass
+      - DB_NAME=accident_db
+
+  db:
+    image: postgres:15
+    container_name: accident_db
+    restart: always
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: accident_user
+      POSTGRES_PASSWORD: accident_pass
+      POSTGRES_DB: accident_db
+    volumes:
+      - accident_db_data:/var/lib/postgresql/data
+      - ./db/schema.sql:/docker-entrypoint-initdb.d/schema.sql
+
+volumes:
+  accident_db_data:
