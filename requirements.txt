@@ -1,0 +1,50 @@
+#############################
+# --- Core ---
+#############################
+streamlit
+pandas
+numpy
+joblib
+requests
+python-dotenv
+scikit-learn>=1.3.0
+tqdm
+
+#############################
+# --- Visualization ---
+#############################
+plotly
+folium
+streamlit-folium
+
+#############################
+# --- Mapping & Geolocation ---
+#############################
+geopy
+openrouteservice
+haversine
+
+#############################
+# --- Database ---
+#############################
+psycopg2-binary
+SQLAlchemy
+
+#############################
+# --- Backend Communication ---
+#############################
+httpx
+
+#############################
+# --- ML / Math ---
+#############################
+xgboost
+scipy
+shap
+
+#############################
+# --- Utils ---
+#############################
+python-dateutil
+pydantic
+orjson
