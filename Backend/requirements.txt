@@ -1,0 +1,42 @@
+#############################
+# --- Framework ---
+#############################
+fastapi
+uvicorn[standard]
+gunicorn
+
+#############################
+# --- Core ---
+#############################
+pandas
+numpy
+python-dotenv
+
+#############################
+# --- Mapping & Routing ---
+#############################
+geopy
+openrouteservice
+haversine
+
+#############################
+# --- Database ---
+#############################
+psycopg2-binary
+SQLAlchemy
+
+#############################
+# --- Machine Learning ---
+#############################
+xgboost
+scipy
+scikit-learn
+
+#############################
+# --- JSON / Utils ---
+#############################
+orjson
+pydantic
+python-dateutil
+requests
+typing-extensions
